@@ -17,6 +17,7 @@
   * [Reporting Issues](#reporting-issues)
 
 ## Overview ##
+This Scriptable Components specifications seek to define a method for the creation and inclusion of dynamic and interactive components in EPUB® Publications, as well as to provide an interoperable publish and subscribe (pubsub) pattern.
 
 ## Charter ##
 The Scriptable Components specifications are being developed under the charter of the EPUB 3 Working Group.
